@@ -1,4 +1,4 @@
-#Multi-Scale Pyramid Image Blending and Semantic Segmentation Evaluation
+Multi-Scale Pyramid Image Blending and Semantic Segmentation Evaluation
 
 This project implements two core Computer Vision pipelines in Python using OpenCV, NumPy, and PyTorch: multi-resolution image blending via Gaussian and Laplacian pyramids, and quantitative semantic segmentation evaluation using a pretrained Pyramid Scene Parsing Network (PSPNet). Together, these modules demonstrate both classical frequency-band image synthesis and deep-learning-based scene understanding. 
 
